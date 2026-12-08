@@ -11,6 +11,6 @@ T09,Invalid name,Name error,"'A' gives name error (2-80 characters); focus on Fu
 T10,Missing consent,Consent error,All fields valid but unchecked consent gives consent error; focus on checkbox; no success,PASS,Playwright run
 T11,Valid sample form,Local confirmation only,Success message shown; no errors; zero non-GET network requests,PASS,screenshots/form_valid_375.png; screenshots/form_valid_1440.png
 T12,Images,Logo and art load with descriptive alt,Both SVGs loaded (naturalWidth>0) at all widths; alt 'Fresh Law Firm India' and 'Documents and balanced scales illustration',PASS,Playwright run
-T13,Build,npm run build succeeds,NOT RUN: npm install was blocked in the authoring environment (no network) so Vite could not be installed. An equivalent esbuild production bundle built without errors (app.js 196 KB / app.css 4.8 KB). Run npm run build locally to confirm.,NOT RUN,-
+T13,Build,npm run build succeeds,npm run build completed successfully and generated the dist/ folder; npm run preview served the production build locally at http://localhost:4173/,PASS,User-confirmed local Vite production build and preview; localhost:4173 screenshot
 T14,Console,No errors or deprecated script warnings,Zero console errors/warnings; zero page errors; zero failed requests at 375/768/1024/1440,PASS,Playwright run
-T15,Live preview,Deployed URL loads and form works,NOT RUN: no GitHub push or deployment was possible from the authoring environment,NOT RUN,-
+T15,Live preview,Deployed URL loads and form works,"Live Vercel website loaded successfully; empty submission displayed validation errors; valid sample displayed the expected confirmation message. No information was sent.",PASS,"Live Vercel form confirmation screenshot; empty-form validation confirmed by user"

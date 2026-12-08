@@ -2,6 +2,12 @@
 
 React 18 + Vite 6 single-page landing page with CSS Modules. General information only; no backend, no data is sent or stored.
 
+# Live Demo: <https://fresh-law-firm-landing-page.vercel.app/>
+
+# GitHub Repository: <https://github.com/Sahaj379/Fresh-Law-Firm-Landing-Page>
+
+
+
 ## Setup
 ```bash
 npm install
@@ -33,7 +39,14 @@ public/assets/                logo.svg, legal_illustration.svg (original SVGs, <
 - **Accessibility**: semantic landmarks, skip link, visible focus rings, `role="status"` for success, WCAG AA colour contrast.
 
 ## Testing
-See `TEST_CASES.csv` and the `screenshots/` folder. Tests were run with Playwright (Chromium 158) against a production bundle.
+See `TEST_CASES.csv` and the `screenshots/` folder for detailed test cases and evidence.
+
+- T01–T12: PASS
+- T13 (Production build): PASS — `npm run build` completed successfully.
+- T14 (Console checks): PASS.
+- T15 (Live deployment verification): PASS — The deployed Vercel website loads successfully, empty-form validation works, and submitting valid sample details displays the expected confirmation message. No information is transmitted or stored.
+
+Tests were performed using Playwright (Chromium 158) against a production build. The form displays a local validation confirmation only; no information is transmitted or stored.
 
 ## Originality and sources
 - All components, CSS Modules and validation logic were written from scratch for this brief. No templates, UI kits or copied code were used.
