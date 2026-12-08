@@ -1,0 +1,19 @@
+.shell {
+  font-family: Arial, sans-serif;
+  color: #263e4d;
+}
+
+.skipLink {
+  position: absolute;
+  left: 8px;
+  top: -48px;
+  z-index: 20;
+  padding: 10px 14px;
+  background: #19364b;
+  color: #fff;
+  border-radius: 6px;
+}
+
+.skipLink:focus {
+  top: 8px;
+}

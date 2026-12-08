@@ -1,0 +1,8 @@
+Fresh Law Firm India - Responsive landing page (Job ID fpdW2zqs2Zay93L81xxK)
+
+GitHub repository URL: []
+Live deployment URL:   []
+
+Completed: Header, Hero, Services, RegistrationForm, Footer components with CSS Modules; mobile menu; client-side validation; responsive layouts at 375/768/1024/1440.
+Tested: 13 of 15 cases in TEST_CASES.csv pass (Playwright, Chromium 158). T13 (npm run build with Vite) and T15 (live URL) are marked NOT RUN and must be completed after npm install and deployment.
+No client data is collected, sent or stored.

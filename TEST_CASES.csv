@@ -1,0 +1,16 @@
+Test_ID,Scenario,Expected,Actual,Result,Evidence
+T01,375px viewport,No horizontal overflow; menu works; stacked layout,scrollWidth 375 = clientWidth 375; hero stacked; cards 1 column; Menu toggles aria-expanded true and closes on link click,PASS,screenshots/mobile_375_full.png; screenshots/mobile_375_menu_open.png
+T02,768px viewport,Readable reflow without overlap,No overflow (768/768); inline nav; 2-column hero; 3 cards with wrapped titles and no clipped text,PASS,screenshots/tablet_768_full.png
+T03,1024px viewport,Desktop layout remains fluid,No overflow (1024/1024); H1 48px; 3 card columns,PASS,screenshots/laptop_1024_full.png
+T04,1440px viewport,Matches reference hierarchy,Content 1160px wide starting at x=140 as in reference; header 80px; hero/services/form/footer order matches,PASS,screenshots/desktop_1440_full.png
+T05,Mobile menu keyboard,Toggle and links work with keyboard,Enter on Menu opens (aria-expanded true); Tab to link + Enter navigates to #services and closes menu; Escape closes menu,PASS,Playwright run (see README)
+T06,Navigation and CTA,Correct section anchors,#home #services #registration exist; nav link goes to #services; Register interest CTA goes to #registration,PASS,Playwright run
+T07,Empty form,Accessible required errors,5 inline errors shown; focus moved to Full name; no success message,PASS,screenshots/form_empty_errors_375.png; screenshots/form_empty_errors_1440.png
+T08,Invalid email,Email error; no success,"'not-an-email' gives email error; no success message; input preserved",PASS,screenshots/form_invalid_1440.png
+T09,Invalid name,Name error,"'A' gives name error (2-80 characters); focus on Full name; value preserved",PASS,screenshots/form_invalid_375.png
+T10,Missing consent,Consent error,All fields valid but unchecked consent gives consent error; focus on checkbox; no success,PASS,Playwright run
+T11,Valid sample form,Local confirmation only,Success message shown; no errors; zero non-GET network requests,PASS,screenshots/form_valid_375.png; screenshots/form_valid_1440.png
+T12,Images,Logo and art load with descriptive alt,Both SVGs loaded (naturalWidth>0) at all widths; alt 'Fresh Law Firm India' and 'Documents and balanced scales illustration',PASS,Playwright run
+T13,Build,npm run build succeeds,NOT RUN: npm install was blocked in the authoring environment (no network) so Vite could not be installed. An equivalent esbuild production bundle built without errors (app.js 196 KB / app.css 4.8 KB). Run npm run build locally to confirm.,NOT RUN,-
+T14,Console,No errors or deprecated script warnings,Zero console errors/warnings; zero page errors; zero failed requests at 375/768/1024/1440,PASS,Playwright run
+T15,Live preview,Deployed URL loads and form works,NOT RUN: no GitHub push or deployment was possible from the authoring environment,NOT RUN,-

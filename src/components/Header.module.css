@@ -1,0 +1,111 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  height: 80px;
+  background: #fff;
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1256px;
+  height: 80px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.brand {
+  display: inline-flex;
+  border-radius: 8px;
+}
+
+.logo {
+  display: block;
+  width: auto;
+  height: 48px;
+}
+
+.menuButton {
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: #176d69;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.nav {
+  display: none;
+  position: absolute;
+  top: 80px;
+  left: 0;
+  right: 0;
+  background: #fff;
+  border-top: 1px solid #e3e7ea;
+  box-shadow: 0 8px 16px rgba(25, 54, 75, 0.12);
+}
+
+.navOpen {
+  display: block;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 8px 20px 16px;
+  list-style: none;
+}
+
+.link {
+  display: block;
+  padding: 12px 0;
+  color: #19364b;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.link:hover {
+  color: #176d69;
+  text-decoration: underline;
+}
+
+.menuButton:focus-visible,
+.link:focus-visible,
+.brand:focus-visible {
+  outline: 3px solid #176d69;
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .inner {
+    padding: 0 48px;
+  }
+
+  .menuButton {
+    display: none;
+  }
+
+  .nav {
+    display: block;
+    position: static;
+    border: 0;
+    box-shadow: none;
+    background: transparent;
+  }
+
+  .list {
+    flex-direction: row;
+    gap: 8px;
+    padding: 0;
+  }
+
+  .link {
+    padding: 10px 8px;
+  }
+}
